@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# NetBeans build artifacts
+build/
+dist/
+
+# NetBeans user-specific files
+nbproject/private/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
